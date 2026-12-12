@@ -11,7 +11,6 @@ Aplikacion desktop në Java për vizualizimin dhe analizën e performancës së 
 
 Lënda: *Analiza e Algoritmeve* · Tema NR 3 — *Interpolation Search dhe Exponential Search: implementimi dhe analiza e performancës* (krahasim me Binary Search dhe ndikimi i shpërndarjes së të dhënave).
 
-![Visual Lab](docs/screenshots/01_visual_binary_30_1440x847.png)
 
 ## Nisja e shpejtë
 
