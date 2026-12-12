@@ -1,0 +1,38 @@
+[PASS] Empty array                                                        (84 checks)
+[PASS] Single-element array                                               (48 checks)
+[PASS] Successful searches at every index (unique values)                 (5,040 checks)
+[PASS] Missing values: below, above and between                           (234 checks)
+[PASS] Boundary indices (first / last)                                    (36 checks)
+[PASS] Duplicate values                                                   (72,135 checks)
+[PASS] All-equal array (division by zero guard)                           (180 checks)
+[PASS] Negative integers                                                  (240 checks)
+[PASS] Extreme int values (overflow safety)                               (1,005 checks)
+[PASS] Randomized cross-check vs Arrays.binarySearch (all distributions)  (144,000 checks)
+[PASS] Plain, counted and traced versions agree                           (60,000 checks)
+[PASS] Trace consistency invariants                                       (978,252 checks)
+[PASS] Exponential Search trace has two stages                            (10 checks)
+[PASS] Binary Search probe bound ⌊log2 n⌋ + 1                             (4,800 checks)
+[PASS] Exponential Search probe bound                                     (475 checks)
+[PASS] Interpolation Search: uniform vs outlier behaviour                 (1,033 checks)
+[PASS] Dataset generator: sorted, deterministic, sizes                    (808,357 checks)
+[PASS] Workload generator: success ratio and absence                      (210 checks)
+[PASS] Benchmark run: validation and deterministic counts                 (72 checks)
+[PASS] CSV export format                                                  (8 checks)
+[PASS] Custom array parser                                                (16 checks)
+
+==================================================
+Tests: 21 passed, 0 failed  (2,076,235 assertions, 536 ms)
+Java 27 · Mac OS X
+ALL TESTS PASSED
+[PASS] start button turns into restart at the end
+[PASS] switching algorithm resets playback
+[PASS] invalid target reported in Albanian
+[PASS] unsorted array reported
+[PASS] unsorted array not modified silently
+[PASS] array sorted only on explicit request
+[PASS] custom array search completes
+[PASS] invalid array token reported
+[PASS] EDT responsive during benchmark (max latency 36 ms over 4 pings)
+[PASS] benchmark finished and export enabled
+[PASS] benchmark completion message
+UI smoke test: 11 checks passed, no uncaught exceptions
